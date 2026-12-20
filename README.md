@@ -1,0 +1,66 @@
+# Shadow Monarch Android App (Expo starter)
+
+A dark, blue-accented personal progression tracker for Android. It stores activity logs locally on the device using AsyncStorage.
+
+## Included
+- Hunter rank, character level and total XP dashboard
+- Daily quest logging for UPSC, Data Analytics, revision, workouts, walking/cardio and Namaz
+- Weekly minimum progress
+- Monthly and yearly summaries
+- Activity history and delete/reset controls
+- Local-only storage (no account, no cloud sync)
+
+## Run it on your Android phone
+
+You need a computer with Node.js installed and an Android phone.
+
+1. Install Node.js LTS from the official Node.js website.
+2. Extract this ZIP.
+3. Open a terminal in the extracted `ShadowMonarchAndroid` folder.
+4. Run:
+
+   ```bash
+   npm install
+   npx expo start
+   ```
+
+5. Install **Expo Go** on your Android phone.
+6. Make sure your phone and computer are on the same Wi-Fi network.
+7. Scan the QR code shown in the terminal/browser with Expo Go.
+
+## Build an installable APK
+
+For a standalone Android APK, Expo's EAS Build can build the project in the cloud:
+
+1. Create an Expo account and install EAS CLI: `npm install -g eas-cli`
+2. Run `eas login`
+3. Run `eas build:configure`
+4. Choose an Android APK build profile when prompted, then run `eas build -p android --profile preview`.
+
+You may need an `eas.json` file with:
+
+```json
+{
+  "build": {
+    "preview": {
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  }
+}
+```
+
+## Important scoring notes
+- UPSC and Data Analytics: 20 XP per hour
+- Revision: 10 XP per 30-minute session
+- Workout: 25 XP per session
+- Walking/cardio: 10 XP per session
+- Namaz: 10 XP per prayer logged
+
+This starter uses positive XP only. It intentionally does not automatically punish missed prayers or missed tasks. Genuine disruptions should be handled with flexibility rather than shame. If you want to add optional penalties later, they should be manually applied and capped.
+
+## Current limitations
+- No cloud sync; data remains on this device and may be lost if app data is cleared or the app is uninstalled.
+- Weekly/monthly/yearly reports use calendar dates on the phone.
+- This is a starter project, not yet a Play Store release.

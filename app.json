@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Shadow Monarch",
+    "slug": "shadow-monarch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.shadowmonarch.tracker"
+    },
+    "splash": {
+      "backgroundColor": "#070B14"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8598df77-d407-4d3e-8fe1-8330c8c7573b"
+      }
+    },
+    "owner": "tasin1300"
+  }
+}
