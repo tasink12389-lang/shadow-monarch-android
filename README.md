@@ -51,6 +51,26 @@ You may need an `eas.json` file with:
 }
 ```
 
+## Link this repository to Expo/EAS
+
+This repository is designed to be linked manually to an existing Expo account and EAS project.
+
+1. On [Expo](https://expo.dev), open **Projects** and choose **Create project** or connect an existing project.
+2. Authorize GitHub access when Expo asks you to connect a repository.
+3. Select this private repository: `tasink12389-lang/shadow-monarch-android`.
+4. Select the `main` branch and confirm the project root is this repository root.
+5. Link the repository without sharing Expo credentials or tokens. The repository should not contain `eas.json` credentials or keystores.
+
+To build from this computer:
+
+```powershell
+npx.cmd eas-cli login
+npx.cmd eas-cli init
+npx.cmd eas-cli build --platform android --profile preview --non-interactive
+```
+
+For Expo Go preview, run `npx.cmd expo start` and scan the QR code with Expo Go. Expo Go preview is separate from an EAS APK build.
+
 ## Important scoring notes
 - UPSC and Data Analytics: 20 XP per hour
 - Revision: 10 XP per 30-minute session
